@@ -1,0 +1,314 @@
+[
+  {
+    "id": "G001",
+    "text": "Patient received Pfizer-BioNTech COVID-19 vaccine and developed severe headache and high fever within 6 hours.",
+    "age": 34,
+    "age_group": "Adult",
+    "severity": "Moderate",
+    "entities": [
+      {
+        "start": 17,
+        "end": 44,
+        "label": "DRUG",
+        "text": "Pfizer-BioNTech COVID-19 vaccine"
+      },
+      {
+        "start": 59,
+        "end": 72,
+        "label": "ADE",
+        "text": "severe headache"
+      },
+      {
+        "start": 77,
+        "end": 87,
+        "label": "ADE",
+        "text": "high fever"
+      }
+    ]
+  },
+  {
+    "id": "G002",
+    "text": "Elderly 72-year-old male received Moderna mRNA-1273 and experienced anaphylaxis requiring epinephrine.",
+    "age": 72,
+    "age_group": "Elderly",
+    "severity": "Severe",
+    "entities": [
+      {
+        "start": 34,
+        "end": 51,
+        "label": "DRUG",
+        "text": "Moderna mRNA-1273"
+      },
+      {
+        "start": 68,
+        "end": 79,
+        "label": "ADE",
+        "text": "anaphylaxis"
+      },
+      {
+        "start": 91,
+        "end": 102,
+        "label": "DRUG",
+        "text": "epinephrine"
+      }
+    ]
+  },
+  {
+    "id": "G003",
+    "text": "Child aged 8 received Influenza vaccine and showed mild injection site redness and low-grade fever.",
+    "age": 8,
+    "age_group": "Pediatric",
+    "severity": "Mild",
+    "entities": [
+      {
+        "start": 22,
+        "end": 39,
+        "label": "DRUG",
+        "text": "Influenza vaccine"
+      },
+      {
+        "start": 51,
+        "end": 78,
+        "label": "ADE",
+        "text": "mild injection site redness"
+      },
+      {
+        "start": 83,
+        "end": 98,
+        "label": "ADE",
+        "text": "low-grade fever"
+      }
+    ]
+  },
+  {
+    "id": "G004",
+    "text": "23-year-old female received Johnson and Johnson Janssen COVID-19 vaccine. She developed cerebral venous sinus thrombosis.",
+    "age": 23,
+    "age_group": "Young Adult",
+    "severity": "Severe",
+    "entities": [
+      {
+        "start": 23,
+        "end": 61,
+        "label": "DRUG",
+        "text": "Janssen COVID-19 vaccine"
+      },
+      {
+        "start": 77,
+        "end": 109,
+        "label": "ADE",
+        "text": "cerebral venous sinus thrombosis"
+      }
+    ]
+  },
+  {
+    "id": "G005",
+    "text": "Patient took acetaminophen after Pfizer COVID vaccine booster and experienced mild nausea and fatigue.",
+    "age": 45,
+    "age_group": "Adult",
+    "severity": "Mild",
+    "entities": [
+      {
+        "start": 12,
+        "end": 25,
+        "label": "DRUG",
+        "text": "acetaminophen"
+      },
+      {
+        "start": 32,
+        "end": 53,
+        "label": "DRUG",
+        "text": "Pfizer COVID vaccine"
+      },
+      {
+        "start": 76,
+        "end": 87,
+        "label": "ADE",
+        "text": "mild nausea"
+      },
+      {
+        "start": 92,
+        "end": 99,
+        "label": "ADE",
+        "text": "fatigue"
+      }
+    ]
+  },
+  {
+    "id": "G006",
+    "text": "Senior patient 68 years old vaccinated with AstraZeneca. Developed moderate myalgia and arthralgia lasting 3 days.",
+    "age": 68,
+    "age_group": "Elderly",
+    "severity": "Moderate",
+    "entities": [
+      {
+        "start": 44,
+        "end": 55,
+        "label": "DRUG",
+        "text": "AstraZeneca"
+      },
+      {
+        "start": 68,
+        "end": 84,
+        "label": "ADE",
+        "text": "moderate myalgia"
+      },
+      {
+        "start": 89,
+        "end": 99,
+        "label": "ADE",
+        "text": "arthralgia"
+      }
+    ]
+  },
+  {
+    "id": "G007",
+    "text": "Teenager 16 years old received HPV vaccine Gardasil 9. Experienced syncope immediately post injection.",
+    "age": 16,
+    "age_group": "Adolescent",
+    "severity": "Moderate",
+    "entities": [
+      {
+        "start": 30,
+        "end": 52,
+        "label": "DRUG",
+        "text": "HPV vaccine Gardasil 9"
+      },
+      {
+        "start": 65,
+        "end": 72,
+        "label": "ADE",
+        "text": "syncope"
+      }
+    ]
+  },
+  {
+    "id": "G008",
+    "text": "Patient developed severe anaphylactic shock after receiving Moderna COVID-19 booster. Required ICU admission.",
+    "age": 55,
+    "age_group": "Adult",
+    "severity": "Life-Threatening",
+    "entities": [
+      {
+        "start": 59,
+        "end": 81,
+        "label": "DRUG",
+        "text": "Moderna COVID-19 booster"
+      },
+      {
+        "start": 18,
+        "end": 42,
+        "label": "ADE",
+        "text": "severe anaphylactic shock"
+      }
+    ]
+  },
+  {
+    "id": "G009",
+    "text": "Infant 6 months old received DTaP vaccine and showed irritability and mild swelling at injection site.",
+    "age": 0,
+    "age_group": "Infant",
+    "severity": "Mild",
+    "entities": [
+      {
+        "start": 28,
+        "end": 40,
+        "label": "DRUG",
+        "text": "DTaP vaccine"
+      },
+      {
+        "start": 52,
+        "end": 64,
+        "label": "ADE",
+        "text": "irritability"
+      },
+      {
+        "start": 69,
+        "end": 98,
+        "label": "ADE",
+        "text": "mild swelling at injection site"
+      }
+    ]
+  },
+  {
+    "id": "G010",
+    "text": "Post Pfizer-BioNTech second dose, 28-year-old reported severe chest pain and dyspnea. ECG showed myocarditis.",
+    "age": 28,
+    "age_group": "Young Adult",
+    "severity": "Severe",
+    "entities": [
+      {
+        "start": 5,
+        "end": 21,
+        "label": "DRUG",
+        "text": "Pfizer-BioNTech"
+      },
+      {
+        "start": 53,
+        "end": 70,
+        "label": "ADE",
+        "text": "severe chest pain"
+      },
+      {
+        "start": 75,
+        "end": 82,
+        "label": "ADE",
+        "text": "dyspnea"
+      },
+      {
+        "start": 95,
+        "end": 106,
+        "label": "ADE",
+        "text": "myocarditis"
+      }
+    ]
+  },
+  {
+    "id": "G011",
+    "text": "Patient reported moderate hyperglycemia following Novavax COVID-19 vaccine. Blood glucose spike to 320 mg/dL.",
+    "age": 60,
+    "age_group": "Adult",
+    "severity": "Moderate",
+    "entities": [
+      {
+        "start": 17,
+        "end": 39,
+        "label": "ADE",
+        "text": "moderate hyperglycemia"
+      },
+      {
+        "start": 50,
+        "end": 71,
+        "label": "DRUG",
+        "text": "Novavax COVID-19 vaccine"
+      }
+    ]
+  },
+  {
+    "id": "G012",
+    "text": "Adolescent 15F received meningococcal vaccine MenACWY. Mild arm pain and soreness resolved within 2 days.",
+    "age": 15,
+    "age_group": "Adolescent",
+    "severity": "Mild",
+    "entities": [
+      {
+        "start": 23,
+        "end": 52,
+        "label": "DRUG",
+        "text": "meningococcal vaccine MenACWY"
+      },
+      {
+        "start": 54,
+        "end": 67,
+        "label": "ADE",
+        "text": "Mild arm pain"
+      },
+      {
+        "start": 72,
+        "end": 80,
+        "label": "ADE",
+        "text": "soreness"
+      }
+    ]
+  }
+]

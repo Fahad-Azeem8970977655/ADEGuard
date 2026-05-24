@@ -1,0 +1,201 @@
+id,text,age,age_group,drug,primary_ade,secondary_ade,severity,weak_label,source
+SYN0000,Patient received Moderna mRNA-1273 and developed low-grade fever and arm soreness.,81,Elderly,Moderna mRNA-1273,low-grade fever,arm soreness,Mild,Mild,synthetic
+SYN0001,Patient received AstraZeneca and developed rash and redness at injection site.,28,Young Adult,AstraZeneca,rash,redness at injection site,Moderate,Moderate,synthetic
+SYN0002,Patient received Gardasil 9 and developed mild fatigue and arm soreness.,11,Pediatric,Gardasil 9,mild fatigue,arm soreness,Mild,Mild,synthetic
+SYN0003,Patient received Pfizer-BioNTech and developed rash and redness at injection site.,29,Young Adult,Pfizer-BioNTech,rash,redness at injection site,Moderate,Moderate,synthetic
+SYN0004,Patient received Novavax and developed low-grade fever and mild fatigue.,53,Adult,Novavax,low-grade fever,mild fatigue,Mild,Mild,synthetic
+SYN0005,Patient received Gardasil 9 and developed arm soreness and arm soreness.,20,Young Adult,Gardasil 9,arm soreness,arm soreness,Mild,Mild,synthetic
+SYN0006,Patient received Moderna mRNA-1273 and developed mild fatigue and low-grade fever.,43,Adult,Moderna mRNA-1273,mild fatigue,low-grade fever,Mild,Mild,synthetic
+SYN0007,Patient received Influenza vaccine and developed rash and mild nausea.,44,Adult,Influenza vaccine,rash,mild nausea,Moderate,Moderate,synthetic
+SYN0008,Patient received Moderna mRNA-1273 and developed severe chest pain and mild fatigue.,68,Elderly,Moderna mRNA-1273,severe chest pain,mild fatigue,Severe,Severe,synthetic
+SYN0009,Patient received Influenza vaccine and developed syncope and low-grade fever.,70,Elderly,Influenza vaccine,syncope,low-grade fever,Moderate,Moderate,synthetic
+SYN0010,Patient received Novavax and developed headache and arm soreness.,73,Elderly,Novavax,headache,arm soreness,Moderate,Moderate,synthetic
+SYN0011,Patient received Moderna mRNA-1273 and developed anaphylaxis and mild nausea.,37,Adult,Moderna mRNA-1273,anaphylaxis,mild nausea,Severe,Severe,synthetic
+SYN0012,Patient received Janssen vaccine and developed fever and arm soreness.,35,Adult,Janssen vaccine,fever,arm soreness,Moderate,Moderate,synthetic
+SYN0013,Patient received DTaP and developed low-grade fever and mild fatigue.,47,Adult,DTaP,low-grade fever,mild fatigue,Mild,Mild,synthetic
+SYN0014,Patient received AstraZeneca and developed myalgia and arm soreness.,77,Elderly,AstraZeneca,myalgia,arm soreness,Moderate,Moderate,synthetic
+SYN0015,Patient received Gardasil 9 and developed redness at injection site and arm soreness.,59,Adult,Gardasil 9,redness at injection site,arm soreness,Mild,Mild,synthetic
+SYN0016,Patient received Pfizer-BioNTech and developed mild fatigue and low-grade fever.,41,Adult,Pfizer-BioNTech,mild fatigue,low-grade fever,Mild,Mild,synthetic
+SYN0017,Patient received Influenza vaccine and developed redness at injection site and low-grade fever.,51,Adult,Influenza vaccine,redness at injection site,low-grade fever,Mild,Mild,synthetic
+SYN0018,Patient received Janssen vaccine and developed mild nausea and arm soreness.,27,Young Adult,Janssen vaccine,mild nausea,arm soreness,Mild,Mild,synthetic
+SYN0019,Patient received AstraZeneca and developed redness at injection site and redness at injection site.,33,Young Adult,AstraZeneca,redness at injection site,redness at injection site,Mild,Mild,synthetic
+SYN0020,Patient received Gardasil 9 and developed severe chest pain and low-grade fever.,33,Young Adult,Gardasil 9,severe chest pain,low-grade fever,Severe,Severe,synthetic
+SYN0021,Patient received AstraZeneca and developed headache and mild fatigue.,28,Young Adult,AstraZeneca,headache,mild fatigue,Moderate,Moderate,synthetic
+SYN0022,Patient received AstraZeneca and developed arthralgia and mild nausea.,14,Adolescent,AstraZeneca,arthralgia,mild nausea,Moderate,Moderate,synthetic
+SYN0023,Patient received Moderna mRNA-1273 and developed redness at injection site and mild nausea.,76,Elderly,Moderna mRNA-1273,redness at injection site,mild nausea,Mild,Mild,synthetic
+SYN0024,Patient received Influenza vaccine and developed anaphylaxis and mild fatigue.,67,Elderly,Influenza vaccine,anaphylaxis,mild fatigue,Severe,Severe,synthetic
+SYN0025,Patient received Influenza vaccine and developed fever and mild fatigue.,68,Elderly,Influenza vaccine,fever,mild fatigue,Moderate,Moderate,synthetic
+SYN0026,Patient received Gardasil 9 and developed mild fatigue and low-grade fever.,37,Adult,Gardasil 9,mild fatigue,low-grade fever,Mild,Mild,synthetic
+SYN0027,Patient received AstraZeneca and developed headache and low-grade fever.,64,Elderly,AstraZeneca,headache,low-grade fever,Moderate,Moderate,synthetic
+SYN0028,Patient received Novavax and developed arm soreness and redness at injection site.,81,Elderly,Novavax,arm soreness,redness at injection site,Mild,Mild,synthetic
+SYN0029,Patient received Pfizer-BioNTech and developed vomiting and mild fatigue.,67,Elderly,Pfizer-BioNTech,vomiting,mild fatigue,Moderate,Moderate,synthetic
+SYN0030,Patient received DTaP and developed thrombosis and arm soreness.,14,Adolescent,DTaP,thrombosis,arm soreness,Severe,Severe,synthetic
+SYN0031,Patient received Novavax and developed anaphylaxis and mild fatigue.,7,Pediatric,Novavax,anaphylaxis,mild fatigue,Severe,Severe,synthetic
+SYN0032,Patient received Moderna mRNA-1273 and developed seizure and arm soreness.,62,Elderly,Moderna mRNA-1273,seizure,arm soreness,Severe,Severe,synthetic
+SYN0033,Patient received Janssen vaccine and developed myocarditis and low-grade fever.,16,Adolescent,Janssen vaccine,myocarditis,low-grade fever,Severe,Severe,synthetic
+SYN0034,Patient received Gardasil 9 and developed seizure and arm soreness.,67,Elderly,Gardasil 9,seizure,arm soreness,Severe,Severe,synthetic
+SYN0035,Patient received Gardasil 9 and developed thrombosis and mild nausea.,39,Adult,Gardasil 9,thrombosis,mild nausea,Severe,Severe,synthetic
+SYN0036,Patient received Janssen vaccine and developed arm soreness and mild fatigue.,66,Elderly,Janssen vaccine,arm soreness,mild fatigue,Mild,Mild,synthetic
+SYN0037,Patient received Pfizer-BioNTech and developed myalgia and redness at injection site.,43,Adult,Pfizer-BioNTech,myalgia,redness at injection site,Moderate,Moderate,synthetic
+SYN0038,Patient received Pfizer-BioNTech and developed mild fatigue and arm soreness.,28,Young Adult,Pfizer-BioNTech,mild fatigue,arm soreness,Mild,Mild,synthetic
+SYN0039,Patient received Pfizer-BioNTech and developed anaphylaxis and redness at injection site.,8,Pediatric,Pfizer-BioNTech,anaphylaxis,redness at injection site,Severe,Severe,synthetic
+SYN0040,Patient received Influenza vaccine and developed myalgia and redness at injection site.,30,Young Adult,Influenza vaccine,myalgia,redness at injection site,Moderate,Moderate,synthetic
+SYN0041,Patient received Janssen vaccine and developed mild nausea and mild nausea.,16,Adolescent,Janssen vaccine,mild nausea,mild nausea,Mild,Mild,synthetic
+SYN0042,Patient received Moderna mRNA-1273 and developed mild nausea and low-grade fever.,24,Young Adult,Moderna mRNA-1273,mild nausea,low-grade fever,Mild,Mild,synthetic
+SYN0043,Patient received Gardasil 9 and developed mild fatigue and mild fatigue.,54,Adult,Gardasil 9,mild fatigue,mild fatigue,Mild,Mild,synthetic
+SYN0044,Patient received Gardasil 9 and developed arthralgia and mild fatigue.,7,Pediatric,Gardasil 9,arthralgia,mild fatigue,Moderate,Moderate,synthetic
+SYN0045,Patient received Novavax and developed mild nausea and arm soreness.,31,Young Adult,Novavax,mild nausea,arm soreness,Mild,Mild,synthetic
+SYN0046,Patient received AstraZeneca and developed arm soreness and mild fatigue.,54,Adult,AstraZeneca,arm soreness,mild fatigue,Mild,Mild,synthetic
+SYN0047,Patient received Moderna mRNA-1273 and developed redness at injection site and mild fatigue.,56,Adult,Moderna mRNA-1273,redness at injection site,mild fatigue,Mild,Mild,synthetic
+SYN0048,Patient received Novavax and developed mild nausea and mild nausea.,11,Pediatric,Novavax,mild nausea,mild nausea,Mild,Mild,synthetic
+SYN0049,Patient received Gardasil 9 and developed myocarditis and mild nausea.,27,Young Adult,Gardasil 9,myocarditis,mild nausea,Severe,Severe,synthetic
+SYN0050,Patient received Gardasil 9 and developed mild nausea and low-grade fever.,0,Infant,Gardasil 9,mild nausea,low-grade fever,Mild,Mild,synthetic
+SYN0051,Patient received Janssen vaccine and developed low-grade fever and arm soreness.,54,Adult,Janssen vaccine,low-grade fever,arm soreness,Mild,Mild,synthetic
+SYN0052,Patient received Pfizer-BioNTech and developed headache and mild fatigue.,7,Pediatric,Pfizer-BioNTech,headache,mild fatigue,Moderate,Moderate,synthetic
+SYN0053,Patient received Janssen vaccine and developed arthralgia and redness at injection site.,74,Elderly,Janssen vaccine,arthralgia,redness at injection site,Moderate,Moderate,synthetic
+SYN0054,Patient received Pfizer-BioNTech and developed anaphylaxis and arm soreness.,20,Young Adult,Pfizer-BioNTech,anaphylaxis,arm soreness,Severe,Severe,synthetic
+SYN0055,Patient received Moderna mRNA-1273 and developed myalgia and mild nausea.,8,Pediatric,Moderna mRNA-1273,myalgia,mild nausea,Moderate,Moderate,synthetic
+SYN0056,Patient received Novavax and developed headache and redness at injection site.,15,Adolescent,Novavax,headache,redness at injection site,Moderate,Moderate,synthetic
+SYN0057,Patient received Gardasil 9 and developed syncope and redness at injection site.,10,Pediatric,Gardasil 9,syncope,redness at injection site,Moderate,Moderate,synthetic
+SYN0058,Patient received Influenza vaccine and developed low-grade fever and arm soreness.,40,Adult,Influenza vaccine,low-grade fever,arm soreness,Mild,Mild,synthetic
+SYN0059,Patient received Gardasil 9 and developed low-grade fever and mild nausea.,33,Young Adult,Gardasil 9,low-grade fever,mild nausea,Mild,Mild,synthetic
+SYN0060,Patient received Moderna mRNA-1273 and developed redness at injection site and redness at injection site.,40,Adult,Moderna mRNA-1273,redness at injection site,redness at injection site,Mild,Mild,synthetic
+SYN0061,Patient received Moderna mRNA-1273 and developed syncope and low-grade fever.,12,Adolescent,Moderna mRNA-1273,syncope,low-grade fever,Moderate,Moderate,synthetic
+SYN0062,Patient received DTaP and developed myocarditis and low-grade fever.,16,Adolescent,DTaP,myocarditis,low-grade fever,Severe,Severe,synthetic
+SYN0063,Patient received AstraZeneca and developed redness at injection site and low-grade fever.,36,Adult,AstraZeneca,redness at injection site,low-grade fever,Mild,Mild,synthetic
+SYN0064,Patient received Pfizer-BioNTech and developed syncope and low-grade fever.,78,Elderly,Pfizer-BioNTech,syncope,low-grade fever,Moderate,Moderate,synthetic
+SYN0065,Patient received Moderna mRNA-1273 and developed myocarditis and low-grade fever.,84,Elderly,Moderna mRNA-1273,myocarditis,low-grade fever,Severe,Severe,synthetic
+SYN0066,Patient received Moderna mRNA-1273 and developed myalgia and low-grade fever.,14,Adolescent,Moderna mRNA-1273,myalgia,low-grade fever,Moderate,Moderate,synthetic
+SYN0067,Patient received Novavax and developed myalgia and low-grade fever.,36,Adult,Novavax,myalgia,low-grade fever,Moderate,Moderate,synthetic
+SYN0068,Patient received Janssen vaccine and developed mild fatigue and mild fatigue.,64,Elderly,Janssen vaccine,mild fatigue,mild fatigue,Mild,Mild,synthetic
+SYN0069,Patient received Gardasil 9 and developed headache and mild fatigue.,81,Elderly,Gardasil 9,headache,mild fatigue,Moderate,Moderate,synthetic
+SYN0070,Patient received AstraZeneca and developed fever and arm soreness.,42,Adult,AstraZeneca,fever,arm soreness,Moderate,Moderate,synthetic
+SYN0071,Patient received Gardasil 9 and developed headache and mild fatigue.,56,Adult,Gardasil 9,headache,mild fatigue,Moderate,Moderate,synthetic
+SYN0072,Patient received Pfizer-BioNTech and developed syncope and redness at injection site.,19,Young Adult,Pfizer-BioNTech,syncope,redness at injection site,Moderate,Moderate,synthetic
+SYN0073,Patient received Gardasil 9 and developed low-grade fever and low-grade fever.,18,Young Adult,Gardasil 9,low-grade fever,low-grade fever,Mild,Mild,synthetic
+SYN0074,Patient received DTaP and developed arm soreness and mild fatigue.,5,Pediatric,DTaP,arm soreness,mild fatigue,Mild,Mild,synthetic
+SYN0075,Patient received Gardasil 9 and developed myocarditis and arm soreness.,45,Adult,Gardasil 9,myocarditis,arm soreness,Severe,Severe,synthetic
+SYN0076,Patient received AstraZeneca and developed anaphylaxis and arm soreness.,20,Young Adult,AstraZeneca,anaphylaxis,arm soreness,Severe,Severe,synthetic
+SYN0077,Patient received Gardasil 9 and developed arthralgia and arm soreness.,42,Adult,Gardasil 9,arthralgia,arm soreness,Moderate,Moderate,synthetic
+SYN0078,Patient received AstraZeneca and developed headache and mild nausea.,34,Young Adult,AstraZeneca,headache,mild nausea,Moderate,Moderate,synthetic
+SYN0079,Patient received Janssen vaccine and developed mild nausea and low-grade fever.,4,Pediatric,Janssen vaccine,mild nausea,low-grade fever,Mild,Mild,synthetic
+SYN0080,Patient received Novavax and developed arm soreness and mild nausea.,39,Adult,Novavax,arm soreness,mild nausea,Mild,Mild,synthetic
+SYN0081,Patient received Influenza vaccine and developed thrombosis and low-grade fever.,42,Adult,Influenza vaccine,thrombosis,low-grade fever,Severe,Severe,synthetic
+SYN0082,Patient received Gardasil 9 and developed arthralgia and redness at injection site.,82,Elderly,Gardasil 9,arthralgia,redness at injection site,Moderate,Moderate,synthetic
+SYN0083,Patient received Pfizer-BioNTech and developed low-grade fever and arm soreness.,42,Adult,Pfizer-BioNTech,low-grade fever,arm soreness,Mild,Mild,synthetic
+SYN0084,Patient received Influenza vaccine and developed redness at injection site and mild nausea.,74,Elderly,Influenza vaccine,redness at injection site,mild nausea,Mild,Mild,synthetic
+SYN0085,Patient received DTaP and developed redness at injection site and mild fatigue.,44,Adult,DTaP,redness at injection site,mild fatigue,Mild,Mild,synthetic
+SYN0086,Patient received Novavax and developed mild nausea and mild fatigue.,49,Adult,Novavax,mild nausea,mild fatigue,Mild,Mild,synthetic
+SYN0087,Patient received Novavax and developed mild fatigue and low-grade fever.,66,Elderly,Novavax,mild fatigue,low-grade fever,Mild,Mild,synthetic
+SYN0088,Patient received DTaP and developed headache and low-grade fever.,79,Elderly,DTaP,headache,low-grade fever,Moderate,Moderate,synthetic
+SYN0089,Patient received Influenza vaccine and developed fever and mild nausea.,64,Elderly,Influenza vaccine,fever,mild nausea,Moderate,Moderate,synthetic
+SYN0090,Patient received AstraZeneca and developed mild nausea and arm soreness.,37,Adult,AstraZeneca,mild nausea,arm soreness,Mild,Mild,synthetic
+SYN0091,Patient received Influenza vaccine and developed mild fatigue and low-grade fever.,78,Elderly,Influenza vaccine,mild fatigue,low-grade fever,Mild,Mild,synthetic
+SYN0092,Patient received Novavax and developed redness at injection site and redness at injection site.,36,Adult,Novavax,redness at injection site,redness at injection site,Mild,Mild,synthetic
+SYN0093,Patient received DTaP and developed mild nausea and arm soreness.,83,Elderly,DTaP,mild nausea,arm soreness,Mild,Mild,synthetic
+SYN0094,Patient received Janssen vaccine and developed arthralgia and arm soreness.,65,Elderly,Janssen vaccine,arthralgia,arm soreness,Moderate,Moderate,synthetic
+SYN0095,Patient received Moderna mRNA-1273 and developed redness at injection site and low-grade fever.,84,Elderly,Moderna mRNA-1273,redness at injection site,low-grade fever,Mild,Mild,synthetic
+SYN0096,Patient received Novavax and developed myalgia and arm soreness.,11,Pediatric,Novavax,myalgia,arm soreness,Moderate,Moderate,synthetic
+SYN0097,Patient received Pfizer-BioNTech and developed mild nausea and redness at injection site.,18,Young Adult,Pfizer-BioNTech,mild nausea,redness at injection site,Mild,Mild,synthetic
+SYN0098,Patient received Janssen vaccine and developed redness at injection site and arm soreness.,9,Pediatric,Janssen vaccine,redness at injection site,arm soreness,Mild,Mild,synthetic
+SYN0099,Patient received Janssen vaccine and developed arm soreness and mild fatigue.,49,Adult,Janssen vaccine,arm soreness,mild fatigue,Mild,Mild,synthetic
+SYN0100,Patient received Gardasil 9 and developed redness at injection site and mild nausea.,13,Adolescent,Gardasil 9,redness at injection site,mild nausea,Mild,Mild,synthetic
+SYN0101,Patient received Novavax and developed anaphylaxis and mild nausea.,6,Pediatric,Novavax,anaphylaxis,mild nausea,Severe,Severe,synthetic
+SYN0102,Patient received Janssen vaccine and developed syncope and redness at injection site.,17,Adolescent,Janssen vaccine,syncope,redness at injection site,Moderate,Moderate,synthetic
+SYN0103,Patient received Janssen vaccine and developed rash and redness at injection site.,40,Adult,Janssen vaccine,rash,redness at injection site,Moderate,Moderate,synthetic
+SYN0104,Patient received Janssen vaccine and developed severe chest pain and mild nausea.,54,Adult,Janssen vaccine,severe chest pain,mild nausea,Severe,Severe,synthetic
+SYN0105,Patient received Novavax and developed fever and redness at injection site.,33,Young Adult,Novavax,fever,redness at injection site,Moderate,Moderate,synthetic
+SYN0106,Patient received Novavax and developed mild fatigue and low-grade fever.,62,Elderly,Novavax,mild fatigue,low-grade fever,Mild,Mild,synthetic
+SYN0107,Patient received Influenza vaccine and developed redness at injection site and mild fatigue.,30,Young Adult,Influenza vaccine,redness at injection site,mild fatigue,Mild,Mild,synthetic
+SYN0108,Patient received AstraZeneca and developed arm soreness and arm soreness.,17,Adolescent,AstraZeneca,arm soreness,arm soreness,Mild,Mild,synthetic
+SYN0109,Patient received Gardasil 9 and developed redness at injection site and mild nausea.,8,Pediatric,Gardasil 9,redness at injection site,mild nausea,Mild,Mild,synthetic
+SYN0110,Patient received Pfizer-BioNTech and developed mild nausea and mild nausea.,53,Adult,Pfizer-BioNTech,mild nausea,mild nausea,Mild,Mild,synthetic
+SYN0111,Patient received Pfizer-BioNTech and developed seizure and mild nausea.,74,Elderly,Pfizer-BioNTech,seizure,mild nausea,Severe,Severe,synthetic
+SYN0112,Patient received Pfizer-BioNTech and developed thrombosis and mild nausea.,61,Elderly,Pfizer-BioNTech,thrombosis,mild nausea,Severe,Severe,synthetic
+SYN0113,Patient received Novavax and developed low-grade fever and mild nausea.,53,Adult,Novavax,low-grade fever,mild nausea,Mild,Mild,synthetic
+SYN0114,Patient received Pfizer-BioNTech and developed mild nausea and arm soreness.,62,Elderly,Pfizer-BioNTech,mild nausea,arm soreness,Mild,Mild,synthetic
+SYN0115,Patient received AstraZeneca and developed seizure and mild fatigue.,59,Adult,AstraZeneca,seizure,mild fatigue,Severe,Severe,synthetic
+SYN0116,Patient received Pfizer-BioNTech and developed mild nausea and arm soreness.,50,Adult,Pfizer-BioNTech,mild nausea,arm soreness,Mild,Mild,synthetic
+SYN0117,Patient received AstraZeneca and developed mild nausea and low-grade fever.,59,Adult,AstraZeneca,mild nausea,low-grade fever,Mild,Mild,synthetic
+SYN0118,Patient received Janssen vaccine and developed mild nausea and low-grade fever.,27,Young Adult,Janssen vaccine,mild nausea,low-grade fever,Mild,Mild,synthetic
+SYN0119,Patient received Influenza vaccine and developed vomiting and mild fatigue.,53,Adult,Influenza vaccine,vomiting,mild fatigue,Moderate,Moderate,synthetic
+SYN0120,Patient received Pfizer-BioNTech and developed thrombosis and arm soreness.,69,Elderly,Pfizer-BioNTech,thrombosis,arm soreness,Severe,Severe,synthetic
+SYN0121,Patient received Moderna mRNA-1273 and developed rash and mild fatigue.,83,Elderly,Moderna mRNA-1273,rash,mild fatigue,Moderate,Moderate,synthetic
+SYN0122,Patient received Novavax and developed mild fatigue and redness at injection site.,3,Pediatric,Novavax,mild fatigue,redness at injection site,Mild,Mild,synthetic
+SYN0123,Patient received Novavax and developed mild fatigue and redness at injection site.,19,Young Adult,Novavax,mild fatigue,redness at injection site,Mild,Mild,synthetic
+SYN0124,Patient received Janssen vaccine and developed arthralgia and low-grade fever.,27,Young Adult,Janssen vaccine,arthralgia,low-grade fever,Moderate,Moderate,synthetic
+SYN0125,Patient received Moderna mRNA-1273 and developed myalgia and low-grade fever.,21,Young Adult,Moderna mRNA-1273,myalgia,low-grade fever,Moderate,Moderate,synthetic
+SYN0126,Patient received Pfizer-BioNTech and developed seizure and mild nausea.,13,Adolescent,Pfizer-BioNTech,seizure,mild nausea,Severe,Severe,synthetic
+SYN0127,Patient received Novavax and developed arm soreness and mild fatigue.,50,Adult,Novavax,arm soreness,mild fatigue,Mild,Mild,synthetic
+SYN0128,Patient received Moderna mRNA-1273 and developed syncope and mild fatigue.,38,Adult,Moderna mRNA-1273,syncope,mild fatigue,Moderate,Moderate,synthetic
+SYN0129,Patient received Gardasil 9 and developed headache and redness at injection site.,44,Adult,Gardasil 9,headache,redness at injection site,Moderate,Moderate,synthetic
+SYN0130,Patient received DTaP and developed mild nausea and mild nausea.,82,Elderly,DTaP,mild nausea,mild nausea,Mild,Mild,synthetic
+SYN0131,Patient received Gardasil 9 and developed severe chest pain and arm soreness.,13,Adolescent,Gardasil 9,severe chest pain,arm soreness,Severe,Severe,synthetic
+SYN0132,Patient received AstraZeneca and developed rash and low-grade fever.,55,Adult,AstraZeneca,rash,low-grade fever,Moderate,Moderate,synthetic
+SYN0133,Patient received Janssen vaccine and developed redness at injection site and low-grade fever.,78,Elderly,Janssen vaccine,redness at injection site,low-grade fever,Mild,Mild,synthetic
+SYN0134,Patient received Novavax and developed headache and low-grade fever.,41,Adult,Novavax,headache,low-grade fever,Moderate,Moderate,synthetic
+SYN0135,Patient received Novavax and developed syncope and redness at injection site.,57,Adult,Novavax,syncope,redness at injection site,Moderate,Moderate,synthetic
+SYN0136,Patient received Gardasil 9 and developed mild nausea and low-grade fever.,85,Elderly,Gardasil 9,mild nausea,low-grade fever,Mild,Mild,synthetic
+SYN0137,Patient received Janssen vaccine and developed low-grade fever and low-grade fever.,23,Young Adult,Janssen vaccine,low-grade fever,low-grade fever,Mild,Mild,synthetic
+SYN0138,Patient received Influenza vaccine and developed syncope and arm soreness.,35,Adult,Influenza vaccine,syncope,arm soreness,Moderate,Moderate,synthetic
+SYN0139,Patient received Novavax and developed vomiting and redness at injection site.,10,Pediatric,Novavax,vomiting,redness at injection site,Moderate,Moderate,synthetic
+SYN0140,Patient received Janssen vaccine and developed vomiting and mild nausea.,30,Young Adult,Janssen vaccine,vomiting,mild nausea,Moderate,Moderate,synthetic
+SYN0141,Patient received Moderna mRNA-1273 and developed mild nausea and arm soreness.,2,Pediatric,Moderna mRNA-1273,mild nausea,arm soreness,Mild,Mild,synthetic
+SYN0142,Patient received DTaP and developed redness at injection site and low-grade fever.,39,Adult,DTaP,redness at injection site,low-grade fever,Mild,Mild,synthetic
+SYN0143,Patient received DTaP and developed mild nausea and low-grade fever.,54,Adult,DTaP,mild nausea,low-grade fever,Mild,Mild,synthetic
+SYN0144,Patient received Influenza vaccine and developed arm soreness and low-grade fever.,39,Adult,Influenza vaccine,arm soreness,low-grade fever,Mild,Mild,synthetic
+SYN0145,Patient received AstraZeneca and developed mild nausea and low-grade fever.,15,Adolescent,AstraZeneca,mild nausea,low-grade fever,Mild,Mild,synthetic
+SYN0146,Patient received Influenza vaccine and developed myocarditis and low-grade fever.,75,Elderly,Influenza vaccine,myocarditis,low-grade fever,Severe,Severe,synthetic
+SYN0147,Patient received DTaP and developed mild fatigue and redness at injection site.,29,Young Adult,DTaP,mild fatigue,redness at injection site,Mild,Mild,synthetic
+SYN0148,Patient received Influenza vaccine and developed mild fatigue and redness at injection site.,16,Adolescent,Influenza vaccine,mild fatigue,redness at injection site,Mild,Mild,synthetic
+SYN0149,Patient received AstraZeneca and developed arthralgia and mild nausea.,37,Adult,AstraZeneca,arthralgia,mild nausea,Moderate,Moderate,synthetic
+SYN0150,Patient received Pfizer-BioNTech and developed vomiting and mild nausea.,13,Adolescent,Pfizer-BioNTech,vomiting,mild nausea,Moderate,Moderate,synthetic
+SYN0151,Patient received DTaP and developed mild fatigue and low-grade fever.,56,Adult,DTaP,mild fatigue,low-grade fever,Mild,Mild,synthetic
+SYN0152,Patient received Moderna mRNA-1273 and developed vomiting and mild nausea.,61,Elderly,Moderna mRNA-1273,vomiting,mild nausea,Moderate,Moderate,synthetic
+SYN0153,Patient received Pfizer-BioNTech and developed redness at injection site and low-grade fever.,9,Pediatric,Pfizer-BioNTech,redness at injection site,low-grade fever,Mild,Mild,synthetic
+SYN0154,Patient received Novavax and developed mild nausea and redness at injection site.,10,Pediatric,Novavax,mild nausea,redness at injection site,Mild,Mild,synthetic
+SYN0155,Patient received Novavax and developed vomiting and mild nausea.,76,Elderly,Novavax,vomiting,mild nausea,Moderate,Moderate,synthetic
+SYN0156,Patient received Influenza vaccine and developed severe chest pain and low-grade fever.,56,Adult,Influenza vaccine,severe chest pain,low-grade fever,Severe,Severe,synthetic
+SYN0157,Patient received Pfizer-BioNTech and developed rash and mild fatigue.,72,Elderly,Pfizer-BioNTech,rash,mild fatigue,Moderate,Moderate,synthetic
+SYN0158,Patient received Novavax and developed mild fatigue and arm soreness.,26,Young Adult,Novavax,mild fatigue,arm soreness,Mild,Mild,synthetic
+SYN0159,Patient received AstraZeneca and developed myalgia and mild fatigue.,30,Young Adult,AstraZeneca,myalgia,mild fatigue,Moderate,Moderate,synthetic
+SYN0160,Patient received Janssen vaccine and developed vomiting and low-grade fever.,52,Adult,Janssen vaccine,vomiting,low-grade fever,Moderate,Moderate,synthetic
+SYN0161,Patient received Novavax and developed low-grade fever and mild nausea.,4,Pediatric,Novavax,low-grade fever,mild nausea,Mild,Mild,synthetic
+SYN0162,Patient received Novavax and developed seizure and arm soreness.,9,Pediatric,Novavax,seizure,arm soreness,Severe,Severe,synthetic
+SYN0163,Patient received Moderna mRNA-1273 and developed rash and arm soreness.,54,Adult,Moderna mRNA-1273,rash,arm soreness,Moderate,Moderate,synthetic
+SYN0164,Patient received AstraZeneca and developed arm soreness and low-grade fever.,34,Young Adult,AstraZeneca,arm soreness,low-grade fever,Mild,Mild,synthetic
+SYN0165,Patient received Influenza vaccine and developed mild nausea and low-grade fever.,76,Elderly,Influenza vaccine,mild nausea,low-grade fever,Mild,Mild,synthetic
+SYN0166,Patient received Influenza vaccine and developed vomiting and mild nausea.,51,Adult,Influenza vaccine,vomiting,mild nausea,Moderate,Moderate,synthetic
+SYN0167,Patient received Pfizer-BioNTech and developed thrombosis and redness at injection site.,10,Pediatric,Pfizer-BioNTech,thrombosis,redness at injection site,Severe,Severe,synthetic
+SYN0168,Patient received Pfizer-BioNTech and developed redness at injection site and redness at injection site.,32,Young Adult,Pfizer-BioNTech,redness at injection site,redness at injection site,Mild,Mild,synthetic
+SYN0169,Patient received Influenza vaccine and developed arthralgia and arm soreness.,2,Pediatric,Influenza vaccine,arthralgia,arm soreness,Moderate,Moderate,synthetic
+SYN0170,Patient received Janssen vaccine and developed myocarditis and redness at injection site.,60,Elderly,Janssen vaccine,myocarditis,redness at injection site,Severe,Severe,synthetic
+SYN0171,Patient received Janssen vaccine and developed severe chest pain and low-grade fever.,55,Adult,Janssen vaccine,severe chest pain,low-grade fever,Severe,Severe,synthetic
+SYN0172,Patient received DTaP and developed mild fatigue and arm soreness.,52,Adult,DTaP,mild fatigue,arm soreness,Mild,Mild,synthetic
+SYN0173,Patient received Gardasil 9 and developed fever and mild nausea.,42,Adult,Gardasil 9,fever,mild nausea,Moderate,Moderate,synthetic
+SYN0174,Patient received Pfizer-BioNTech and developed low-grade fever and low-grade fever.,70,Elderly,Pfizer-BioNTech,low-grade fever,low-grade fever,Mild,Mild,synthetic
+SYN0175,Patient received Moderna mRNA-1273 and developed severe chest pain and redness at injection site.,41,Adult,Moderna mRNA-1273,severe chest pain,redness at injection site,Severe,Severe,synthetic
+SYN0176,Patient received Janssen vaccine and developed arm soreness and redness at injection site.,0,Infant,Janssen vaccine,arm soreness,redness at injection site,Mild,Mild,synthetic
+SYN0177,Patient received Janssen vaccine and developed arthralgia and mild fatigue.,46,Adult,Janssen vaccine,arthralgia,mild fatigue,Moderate,Moderate,synthetic
+SYN0178,Patient received Influenza vaccine and developed fever and mild nausea.,26,Young Adult,Influenza vaccine,fever,mild nausea,Moderate,Moderate,synthetic
+SYN0179,Patient received Moderna mRNA-1273 and developed redness at injection site and arm soreness.,62,Elderly,Moderna mRNA-1273,redness at injection site,arm soreness,Mild,Mild,synthetic
+SYN0180,Patient received Influenza vaccine and developed syncope and mild nausea.,20,Young Adult,Influenza vaccine,syncope,mild nausea,Moderate,Moderate,synthetic
+SYN0181,Patient received Novavax and developed anaphylaxis and mild nausea.,11,Pediatric,Novavax,anaphylaxis,mild nausea,Severe,Severe,synthetic
+SYN0182,Patient received AstraZeneca and developed low-grade fever and redness at injection site.,15,Adolescent,AstraZeneca,low-grade fever,redness at injection site,Mild,Mild,synthetic
+SYN0183,Patient received Gardasil 9 and developed vomiting and arm soreness.,34,Young Adult,Gardasil 9,vomiting,arm soreness,Moderate,Moderate,synthetic
+SYN0184,Patient received AstraZeneca and developed redness at injection site and redness at injection site.,58,Adult,AstraZeneca,redness at injection site,redness at injection site,Mild,Mild,synthetic
+SYN0185,Patient received Moderna mRNA-1273 and developed mild nausea and low-grade fever.,17,Adolescent,Moderna mRNA-1273,mild nausea,low-grade fever,Mild,Mild,synthetic
+SYN0186,Patient received Influenza vaccine and developed fever and low-grade fever.,64,Elderly,Influenza vaccine,fever,low-grade fever,Moderate,Moderate,synthetic
+SYN0187,Patient received Janssen vaccine and developed severe chest pain and redness at injection site.,75,Elderly,Janssen vaccine,severe chest pain,redness at injection site,Severe,Severe,synthetic
+SYN0188,Patient received DTaP and developed redness at injection site and mild nausea.,61,Elderly,DTaP,redness at injection site,mild nausea,Mild,Mild,synthetic
+SYN0189,Patient received DTaP and developed myocarditis and redness at injection site.,58,Adult,DTaP,myocarditis,redness at injection site,Severe,Severe,synthetic
+SYN0190,Patient received Novavax and developed severe chest pain and mild fatigue.,49,Adult,Novavax,severe chest pain,mild fatigue,Severe,Severe,synthetic
+SYN0191,Patient received Janssen vaccine and developed arthralgia and mild nausea.,40,Adult,Janssen vaccine,arthralgia,mild nausea,Moderate,Moderate,synthetic
+SYN0192,Patient received AstraZeneca and developed mild fatigue and arm soreness.,49,Adult,AstraZeneca,mild fatigue,arm soreness,Mild,Mild,synthetic
+SYN0193,Patient received DTaP and developed severe chest pain and mild fatigue.,64,Elderly,DTaP,severe chest pain,mild fatigue,Severe,Severe,synthetic
+SYN0194,Patient received Janssen vaccine and developed arm soreness and mild nausea.,67,Elderly,Janssen vaccine,arm soreness,mild nausea,Mild,Mild,synthetic
+SYN0195,Patient received AstraZeneca and developed low-grade fever and low-grade fever.,83,Elderly,AstraZeneca,low-grade fever,low-grade fever,Mild,Mild,synthetic
+SYN0196,Patient received Gardasil 9 and developed arthralgia and low-grade fever.,79,Elderly,Gardasil 9,arthralgia,low-grade fever,Moderate,Moderate,synthetic
+SYN0197,Patient received Gardasil 9 and developed severe chest pain and redness at injection site.,68,Elderly,Gardasil 9,severe chest pain,redness at injection site,Severe,Severe,synthetic
+SYN0198,Patient received Moderna mRNA-1273 and developed low-grade fever and arm soreness.,4,Pediatric,Moderna mRNA-1273,low-grade fever,arm soreness,Mild,Mild,synthetic
+SYN0199,Patient received Gardasil 9 and developed anaphylaxis and mild nausea.,11,Pediatric,Gardasil 9,anaphylaxis,mild nausea,Severe,Severe,synthetic
