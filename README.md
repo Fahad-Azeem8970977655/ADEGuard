@@ -9,9 +9,6 @@
 [![HDBSCAN](https://img.shields.io/badge/HDBSCAN-Clustering-06B6D4?style=for-the-badge)](https://hdbscan.readthedocs.io)
 [![License](https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge)](LICENSE)
 
-**Built for CureviaAI · Codebasics Resume Project Challenge**
-
-[🚀 Live Demo](#) · [📹 Video Presentation](#) · [📄 Report](#) · [🔗 LinkedIn Post](#)
 
 </div>
 
