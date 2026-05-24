@@ -226,9 +226,9 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ## 👨‍💻 Author
 
-**Peter Pandey** — AI Engineer, CureviaAI  
-📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) · [GitHub](https://github.com/yourusername)
+**Fahad Azeem** — AI Engineer, 
+📧 fahadazeem880@gmail.com 
+
 
 ---
 
